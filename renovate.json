@@ -16,6 +16,11 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": ["python"],
       "groupName": "python"
+    },
+    {
+      "matchDatasources": ["pypi"],
+      "matchPackageNames": ["yt-dlp"],
+      "minimumReleaseAge": "3 days"
     }
   ]
 }
