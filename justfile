@@ -12,5 +12,5 @@ smoke-image: build-image
 
 update-requirements:
     uv pip compile --generate-hashes --exclude-newer=P7D \
-        --exclude-newer-package yt-dlp=P3D \
+        --exclude-newer-package=yt-dlp=P3D \
         --output-file=requirements.txt requirements.in
