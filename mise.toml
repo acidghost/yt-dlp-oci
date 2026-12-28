@@ -4,5 +4,5 @@ lockfile = true
 pin = true
 
 [tools]
-just = "1.59.0"
+just = "1.60.0"
 uv = "0.13.15"
